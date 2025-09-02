@@ -1,0 +1,339 @@
+/* Universal Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  color: black;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 1rem 2rem;
+  background-color: #000;
+  color: white;
+}
+
+header.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  /* background-color: black; keep background so it doesn't look transparent when scrolling */
+  padding: 1rem 2rem;
+}
+
+.logo {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.logo-img {
+  border: none;
+  background-color: transparent;
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.comp {
+  font-size: 22px;
+  font-weight: bold;
+  color: orange;
+}
+
+/* Navigation */
+
+.nav {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.nav li a:hover {
+  color: orange;
+}
+/* Hero section */
+.section-1 {
+  /* text-align: center;
+  padding: 3rem 1rem;
+  background-color: orange;
+  color: white; */
+
+  height: 100vh;
+  background: url("image/logo/lnd.jpg") no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 3rem;
+  text-align: center;
+  color: white;
+  animation: fadeIn 2s ease-in-out;
+  border-radius: 10px;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.section-1 h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: orange;
+}
+.section-1 h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+.section-1 a {
+  display: inline-block;
+  background-color: orange;
+  color: #f4f4f4;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+.section-1 a:hover {
+  background-color: white;
+  color: black;
+}
+
+/* About session */
+.about {
+  background-color: white;
+  color: black;
+  padding: 2rem;
+  border-top: 1px solid #ddd;
+}
+.about h2 {
+  text-align: center;
+  color: orange;
+  margin-bottom: 1rem;
+}
+
+.about a {
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.about a:hover {
+  background-color: white;
+  color: black;
+}
+
+/* mission vision & why */
+
+.mission,
+.vision,
+.why {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: white;
+}
+
+.mission h2,
+.vision h2,
+.why h2 {
+  color: orange;
+  margin-bottom: 15px;
+}
+
+.why ul {
+  display: grid;
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 600px;
+}
+.why ul li {
+  margin: 10px 0;
+  font-weight: 500;
+  color: #333;
+}
+
+.why-us {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  padding-left: 1rem;
+  list-style: none;
+}
+
+/* services */
+
+.service {
+  padding: 2rem;
+  background-color: white;
+}
+.service h2 {
+  text-align: center;
+  color: orange;
+  margin-bottom: 1rem;
+}
+.service-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 2rem 1rem;
+  /* border: 1px solid #333; */
+  /* border-radius: 10px; */
+  /* margin: 0 10px; */
+}
+.service-box {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  color: white;
+  box-shadow: 0 0 10px rgba(255, 165, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+.service-box h3 {
+  text-align: center;
+  color: orange;
+  margin-bottom: 10px;
+  /* padding: 30px 0; */
+}
+.service-box p {
+  text-align: center;
+}
+
+.service-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  background-color: #fff;
+  color: #333;
+}
+
+.info h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+.info p,
+.info li {
+  font-size: 0.95rem;
+  margin: 0.4rem 0;
+}
+
+.info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.social-icons {
+  margin-top: 1rem;
+}
+
+.social-icons a {
+  margin-right: 10px;
+  font-size: 1.2rem;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: orange; /* Use your brand color */
+}
+
+.info-contact i {
+  margin-right: 8px;
+  color: orange;
+}
+
+.reach-text {
+  text-align: center;
+  margin-top: 2rem;
+  font-style: italic;
+}
+
+footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* project-section */
+
+.project {
+  padding: 2rem;
+  background-color: white;
+}
+.project h2 {
+  text-align: center;
+  color: orange;
+  margin-bottom: 1rem;
+}
+.project p {
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.project-img1 .project-img2 {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  margin: 1rem;
+  flex-wrap: wrap;
+}
+
+.project-box {
+  width: 250px;
+  height: auto;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+figcaption {
+  margin-bottom: 2rem;
+  text-align: center;
+  font-style: italic;
+  color: #444;
+}
